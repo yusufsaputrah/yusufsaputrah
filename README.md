@@ -1,9 +1,5 @@
-# Hi, I'm Yusuf Saputrah <img src="./terminal.svg" width="36" height="28" alt="">
+# <img src="./hello.svg" alt="Halo!" width="112" height="36"> I'm Yusuf Saputrah
 
-I'm a full-stack developer from Indonesia. I build mobile apps with Flutter and web apps with React, Vue and Laravel. I also work with Kotlin on Android and Swift on iOS.
+I'm a full-stack developer from Surabaya, Indonesia. I usually reach for Flutter when I build mobile apps, and React, Vue or Laravel when I work on the web.
 
-Right now I'm interning at PT Dutakom Wibawa Putra, where I use Python and React to help the sales team track customer follow-ups in Odoo CRM.
-
-I've also been working on technical SEO for [my portfolio](https://github.com/yusufsaputrah/Portofolio-latest). Each project gets its own HTML page with a unique title and description. The build checks for broken links before I publish.
-
-[LinkedIn](https://www.linkedin.com/in/yusufsaputrah/) · [Email](mailto:me@yusufsaputrah12.com)
+I like figuring out the little things that make a site easier to use on a phone, like where a button sits or how a long title wraps. Lately, I’ve also been exploring how pre-rendering helps with technical SEO.
